@@ -1,0 +1,4 @@
+print("hello world python")
+name = input("enter your name:")
+print("welcome to pythonn programming,",name)
+print("I am learning cybersecurity")
